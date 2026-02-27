@@ -1,0 +1,20 @@
+{
+  "name": "retention-os-pro",
+  "version": "1.0.0",
+  "description": "Content intelligence engine for Web3 creators",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev:backend": "node backend/server.js",
+    "dev:frontend": "cd frontend && npm run dev"
+  },
+  "keywords": ["web3", "content", "creator", "retention"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.6",
+    "body-parser": "^1.20.2"
+  }
+}
